@@ -32,5 +32,12 @@
     "blog": {
       "details": "Includes rich text editing and user profiles."
     }
+  },
+  "header": {
+    "title": "My Portfolio",
+    "projects": "Projects",
+    "language": "Change language",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode"
   }
 }

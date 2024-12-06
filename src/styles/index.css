@@ -2,76 +2,164 @@
 @tailwind components;
 @tailwind utilities;
 
+html {
+    scroll-behavior: smooth;
+}
+
 :root {
-    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
-    line-height: 1.5;
-    font-weight: 400;
-
-    color-scheme: light dark;
-    color: rgba(255, 255, 255, 0.87);
-    background-color: #242424;
-
-    font-synthesis: none;
-    text-rendering: optimizeLegibility;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
+    --primary-bg: #f4f6f8; /* Light gray background like the example */
+    --primary-text: #2d3748; /* Neutral dark gray for text */
+    --secondary-bg: #ffffff; /* White for cards and highlights */
+    --accent: #3b82f6; /* Soft blue for highlights */
+    --accent-hover: #2563eb; /* Slightly darker blue for hover states */
+    --secondary-accent: #6366f1; /* Lavender blue for secondary highlights */
+    --header-bg: #ffffff; /* White for header for minimalistic look */
+    --footer-bg: #ffffff; /* White footer */
+    --button-bg: #2563eb; /* Blue buttons */
+    --button-text: #ffffff; /* White text for buttons */
+    --card-bg: #ffffff; /* White for cards */
+    --border-color: #e5e7eb; /* Light gray for borders */
+    --shadow-color: rgba(0, 0, 0, 0.05); /* Subtle shadow color */
+    --font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
 }
 
-a {
-    font-weight: 500;
-    color: #646cff;
-    text-decoration: inherit;
+[data-theme="dark"] {
+    --primary-bg: #121212; /* Deep neutral gray for main background */
+    --primary-text: #e4e4e7; /* Soft, light gray for text */
+    --secondary-bg: #1e1e2e; /* Slightly lighter gray for cards and sections */
+    --accent: #7dd3fc; /* Soft blue for accents */
+    --accent-hover: #38bdf8; /* Brighter blue for hover states */
+    --secondary-accent: #a78bfa; /* Lavender for secondary highlights */
+    --header-bg: #1c1c28; /* Neutral gray for header */
+    --footer-bg: #1c1c28; /* Matching footer background */
+    --button-bg: #38bdf8; /* Blue for buttons */
+    --button-text: #2d3748; /* White text for buttons */
+    --card-bg: #1e1e2e; /* Slight contrast for cards */
+    --border-color: #2a2a3c; /* Subtle gray for borders */
+    --shadow-color: rgba(0, 0, 0, 0.4); /* Softer shadow for dark mode */
 }
 
-a:hover {
-    color: #535bf2;
-}
-
+/* General Styling */
 body {
+    background-color: var(--primary-bg);
+    color: var(--primary-text);
     margin: 0;
+    font-family: var(--font-family);
     display: flex;
-    place-items: center;
-    min-width: 320px;
+    flex-direction: column;
     min-height: 100vh;
 }
 
-h1 {
-    font-size: 3.2em;
-    line-height: 1.1;
+/* Header */
+header {
+    background-color: var(--header-bg);
+    color: var(--primary-text);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 2px 4px var(--shadow-color);
+    font-size: 1rem;
+    font-weight: 600;
 }
 
-button {
+/* Footer */
+footer {
+    background-color: var(--footer-bg);
+    color: var(--primary-text);
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.875rem;
+    border-top: 1px solid var(--border-color);
+}
+
+/* Cards */
+article {
+    background-color: var(--card-bg);
+    color: var(--primary-text);
+    padding: 1.5rem;
     border-radius: 8px;
-    border: 1px solid transparent;
+    box-shadow: 0 4px 6px var(--shadow-color);
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+article:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 12px var(--shadow-color);
+}
+
+/* Buttons */
+button {
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    border-radius: 8px;
+    border: none;
     padding: 0.6em 1.2em;
-    font-size: 1em;
+    font-size: 0.9rem;
     font-weight: 500;
-    font-family: inherit;
-    background-color: #1a1a1a;
     cursor: pointer;
-    transition: border-color 0.25s;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 button:hover {
-    border-color: #646cff;
+    background-color: var(--accent-hover);
+    box-shadow: 0 4px 6px var(--shadow-color);
 }
 
-button:focus,
-button:focus-visible {
-    outline: 4px auto -webkit-focus-ring-color;
+/* Links */
+a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
 }
 
-@media (prefers-color-scheme: light) {
-    :root {
-        color: #213547;
-        background-color: #ffffff;
-    }
+a:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+}
 
-    a:hover {
-        color: #747bff;
-    }
+/* Select Dropdown */
+select {
+    background-color: var(--secondary-bg);
+    color: var(--primary-text);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 0.5em;
+    font-size: 0.9rem;
+    font-family: inherit;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
 
-    button {
-        background-color: #f9f9f9;
-    }
+select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 3px var(--accent);
+}
+
+/* Typography */
+h1 {
+    color: var(--primary-text);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    color: var(--primary-text);
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+/* Responsive Grid */
+section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
 }

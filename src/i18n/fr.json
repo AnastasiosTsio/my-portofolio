@@ -32,5 +32,12 @@
     "blog": {
       "details": "Inclut un éditeur riche et des profils utilisateur."
     }
+  },
+  "header": {
+    "title": "Mon Portefeuille",
+    "projects": "Projets",
+    "language": "Changer la langue",
+    "darkMode": "Mode sombre",
+    "lightMode": "Mode clair"
   }
 }
