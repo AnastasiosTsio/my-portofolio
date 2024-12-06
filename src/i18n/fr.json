@@ -1,0 +1,36 @@
+{
+  "welcome": "Bienvenue sur mon portfolio",
+  "projects": {
+    "title": "Mes Projets",
+    "goBack": "Retour",
+    "notFound": "Projet introuvable !",
+    "list": [
+      {
+        "id": "portfolio",
+        "title": "Site Portfolio",
+        "description": "Un site portfolio personnel."
+      },
+      {
+        "id": "ecommerce",
+        "title": "Application E-Commerce",
+        "description": "Une plateforme de shopping en ligne."
+      },
+      {
+        "id": "blog",
+        "title": "Application Blog",
+        "description": "Une plateforme de blogs pour écrivains."
+      }
+    ]
+  },
+  "projectDetails": {
+    "portfolio": {
+      "details": "Construit avec React, Tailwind et TypeScript."
+    },
+    "ecommerce": {
+      "details": "Comprend la gestion du panier et un paiement sécurisé."
+    },
+    "blog": {
+      "details": "Inclut un éditeur riche et des profils utilisateur."
+    }
+  }
+}

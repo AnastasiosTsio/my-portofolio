@@ -1,0 +1,36 @@
+{
+  "welcome": "Welcome to My Portfolio",
+  "projects": {
+    "title": "My Projects",
+    "goBack": "Go Back",
+    "notFound": "Project not found!",
+    "list": [
+      {
+        "id": "portfolio",
+        "title": "Portfolio Website",
+        "description": "A personal portfolio website."
+      },
+      {
+        "id": "ecommerce",
+        "title": "E-Commerce App",
+        "description": "An online shopping platform."
+      },
+      {
+        "id": "blog",
+        "title": "Blog App",
+        "description": "A blogging platform for writers."
+      }
+    ]
+  },
+  "projectDetails": {
+    "portfolio": {
+      "details": "Built with React, Tailwind, and TypeScript."
+    },
+    "ecommerce": {
+      "details": "Features include cart management and secure checkout."
+    },
+    "blog": {
+      "details": "Includes rich text editing and user profiles."
+    }
+  }
+}
