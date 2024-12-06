@@ -1,10 +1,13 @@
-import {useState} from "react";
+import {useEffect, useState} from "react";
 import {useTranslation} from "react-i18next";
-import {Link, useNavigate} from "react-router-dom";
+import {Link, useLocation, useNavigate} from "react-router-dom";
 
 export default function Header() {
     const {t, i18n} = useTranslation();
     const [darkMode, setDarkMode] = useState(false);
+    const [scrollToProjectsAfterNavigation, setScrollToProjectsAfterNavigation] = useState(false);
+    const navigate = useNavigate();
+    const location = useLocation();
 
     const toggleDarkMode = () => {
         const htmlElement = document.documentElement;
@@ -13,37 +16,44 @@ export default function Header() {
         setDarkMode(!darkMode);
     };
 
-    const navigate = useNavigate();
-
     const handleScrollToProjects = (e: React.MouseEvent<HTMLAnchorElement, MouseEvent>) => {
-        e.preventDefault(); // Prevent default anchor behavior
-        navigate("/"); // Ensure we're on the correct route
-        setTimeout(() => {
-            const projectsSection = document.getElementById("projects");
-            if (projectsSection) {
-                projectsSection.scrollIntoView({behavior: "smooth"});
-            }
-        }, 0); // Delay to allow route change
+        e.preventDefault();
+        if (location.pathname !== "/") {
+            // Set the flag to scroll after navigation
+            setScrollToProjectsAfterNavigation(true);
+            navigate("/");
+        } else {
+            scrollToProjects();
+        }
     };
 
+    const scrollToProjects = () => {
+        const projectsSection = document.getElementById("projects");
+        if (projectsSection) {
+            projectsSection.scrollIntoView({behavior: "smooth"});
+        }
+    };
+
+    useEffect(() => {
+        if (scrollToProjectsAfterNavigation && location.pathname === "/") {
+            scrollToProjects();
+            setScrollToProjectsAfterNavigation(false);
+        }
+    }, [location.pathname, scrollToProjectsAfterNavigation]);
 
     const changeLanguage = (language: string) => {
         i18n.changeLanguage(language);
     };
 
     return (
-        <header
-            className="p-4 flex items-center justify-between">
-            {/* Title on the left */}
+        <header className="p-4 flex items-center justify-between">
             <h1 className="text-2xl font-bold">
                 <Link to="/">{t("header.title")}</Link>
             </h1>
-
-            {/* Navigation on the right */}
             <nav className="flex items-center space-x-4">
                 <a
-                    href="#projects" // Preserve semantic structure
-                    onClick={handleScrollToProjects} // Programmatically scroll
+                    href="#projects"
+                    onClick={handleScrollToProjects}
                     className="hover:underline"
                 >
                     {t("header.projects")}
@@ -67,4 +77,3 @@ export default function Header() {
         </header>
     );
 }
-
