@@ -14,11 +14,14 @@ export default function Projects() {
             <h1 className="text-3xl font-bold mb-6">{t('projects.title')}</h1>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 {projects.map((project) => (
-                    <div
+                    <article
                         key={project.id}
                         className="border p-4 rounded-lg shadow hover:shadow-lg transition"
+                        aria-labelledby={`project-title-${project.id}`}
                     >
-                        <h2 className="text-xl font-semibold">{project.title}</h2>
+                        <h2 id={`project-title-${project.id}`} className="text-xl font-semibold">
+                            {project.title}
+                        </h2>
                         <p className="text-gray-600">{project.description}</p>
                         <Link
                             to={`/projects/${project.id}`} // Dynamic link to the detailed page
@@ -26,7 +29,7 @@ export default function Projects() {
                         >
                             {t('projects.viewDetails', 'View Details')}
                         </Link>
-                    </div>
+                    </article>
                 ))}
             </div>
         </div>
