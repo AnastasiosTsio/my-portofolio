@@ -6,31 +6,116 @@
     "notFound": "Project not found!",
     "list": [
       {
-        "id": "portfolio",
-        "title": "Portfolio Website",
-        "description": "A personal portfolio website."
-      },
-      {
         "id": "ecommerce",
         "title": "E-Commerce App",
-        "description": "An online shopping platform."
+        "description": "Development of an online shopping platform with JHipster, mobile-first design, and Azure cluster deployment.",
+        "category": "Web Development"
       },
       {
-        "id": "blog",
-        "title": "Blog App",
-        "description": "A blogging platform for writers."
+        "id": "ocean-body-comparison",
+        "title": "Comparison of Ocean and Human Body",
+        "description": "An interactive static website exploring similarities between the ocean and the human body, using Tailwind, TypeScript, and Vite.",
+        "category": "Competition Projects"
+      },
+      {
+        "id": "nanvix-optimization",
+        "title": "Nanvix Optimization",
+        "description": "Performance improvements for the Nanvix OS, including disk block prefetching, semaphore abstraction, and scheduling enhancements.",
+        "category": "System Optimization"
+      },
+      {
+        "id": "pentesting-tool",
+        "title": "Automated Pentesting Tool",
+        "description": "Developed a pentesting tool to scan for vulnerabilities like XSS, SQL injection, and form weaknesses, with Docker Engine API integration.",
+        "category": "Cybersecurity"
+      },
+      {
+        "id": "climate-action-tool",
+        "title": "Truth vs. Myths: Climate Action Tool",
+        "description": "Interactive app debunking climate crisis misconceptions, based on reliable data from GIEC, ADEME, and Réseau Action Climat.",
+        "category": "Competition Projects"
+      },
+      {
+        "id": "2d-platform-game",
+        "title": "2D Platform Game",
+        "description": "Designed and developed a 2D platform game in Java, including in-game entity automata, file parsing, and special abilities.",
+        "category": "Game Development"
+      },
+      {
+        "id": "std-awareness",
+        "title": "Interactive STD Awareness Website",
+        "description": "Created a website on STD awareness using TypeScript and Docker during the Nuit de l'Info competition, securing 3rd place in the Airbus challenge.",
+        "category": "Competition Projects"
       }
     ]
   },
   "projectDetails": {
-    "portfolio": {
-      "details": "Built with React, Tailwind, and TypeScript."
-    },
+    "techStack": "Tech Stack",
     "ecommerce": {
-      "details": "Features include cart management and secure checkout."
+      "details": "This project was part of an academic exercise at Polytech Grenoble. The objective was to create a modern, responsive e-commerce application named 'Mes Meilleurs Menus.' This SPA allows users to manage their shopping activities efficiently. Beyond implementing the features, emphasis was placed on mobile-first design, agile methodologies, and CI/CD pipelines for seamless deployment on Azure clusters. The application demonstrates scalability and reliability, aligning with industry standards for web application development.",
+      "tech-stack": [
+        "JHipster",
+        "Vue.js",
+        "Azure",
+        "CI/CD",
+        "Git",
+        "Spring Boot",
+        "Java"
+      ]
     },
-    "blog": {
-      "details": "Includes rich text editing and user profiles."
+    "ocean-body-comparison": {
+      "details": "An educational and interactive static website developed during Nuit de l'Info 2024. It creatively presents the similarities between the ocean and the human body. Using a minimalist approach and modern frontend technologies, the project delivers an engaging user experience while promoting awareness about the interconnectedness of natural systems.",
+      "tech-stack": [
+        "Vite",
+        "TypeScript",
+        "Tailwind CSS",
+        "Git",
+        "HTML"
+      ]
+    },
+    "nanvix-optimization": {
+      "details": "This project focused on enhancing the performance and features of the Nanvix operating system. Contributions included implementing advanced disk block prefetching with breada(), creating complete POSIX-compliant semaphore abstractions, and optimizing process scheduling for better resource management. These changes resulted in significant performance gains, showcasing expertise in kernel development and low-level programming.",
+      "tech-stack": [
+        "C",
+        "Nanvix",
+        "Unix"
+      ]
+    },
+    "pentesting-tool": {
+      "details": "An automated pentesting tool developed collaboratively to streamline vulnerability assessments. The tool identifies XSS, SQL injection, and form vulnerabilities while also performing port scanning and accessible page enumeration. Docker Engine API integration ensured secure and scalable operations. This project not only addressed real-world cybersecurity challenges but also demonstrated a focus on extensibility and secure communication via Docker TLS.",
+      "tech-stack": [
+        "Docker",
+        "Java",
+        "APIs",
+        "Git",
+        "Cybersecurity Tools"
+      ]
+    },
+    "climate-action-tool": {
+      "details": "Developed during Nuit de l'Info 2023, this interactive application aimed to debunk climate action myths while promoting practical and socially equitable solutions. With data from reliable sources such as GIEC and ADEME, the app educates users on effective strategies to combat climate change. The user-friendly interface and focus on actionable information set this project apart.",
+      "tech-stack": [
+        "HTML",
+        "CSS",
+        "Git",
+        "JavaScript"
+      ]
+    },
+    "2d-platform-game": {
+      "details": "This 2D platform game was developed as a collaborative project in Java. The game features engaging mechanics like in-game entity automata, movement dynamics, and special abilities. A custom parser was created to convert .gal files into Java classes, ensuring streamlined development for level designs. Delivered within tight deadlines, the project exemplifies teamwork and technical expertise in game development.",
+      "tech-stack": [
+        "Java",
+        "Git"
+      ]
+    },
+    "std-awareness": {
+      "details": "An interactive website designed to raise awareness about STDs, developed during Nuit de l'Info 2022. The project stood out for its innovative and user-friendly approach, securing 3rd place in the Airbus challenge. The focus was on delivering accurate information with a clean and responsive design, leveraging modern tools for efficient development and deployment.",
+      "tech-stack": [
+        "TypeScript",
+        "Docker",
+        "Git",
+        "HTML",
+        "CSS"
+      ]
     }
   },
   "header": {
@@ -39,5 +124,13 @@
     "language": "Change language",
     "darkMode": "Dark Mode",
     "lightMode": "Light Mode"
+  },
+  "aboutMe": {
+    "title": "About Me",
+    "description": [
+      "I am a Master’s student in Computer Science at Polytech Grenoble, deeply passionate about software development, with a strong focus on full-stack development and cybersecurity.",
+      "I have gained valuable experience in web application development through internships, where I worked with technologies such as C#, .NET, and Next.js. I find great satisfaction in collaborating with teams to tackle complex technical challenges.",
+      "Trilingual in French, Greek, and English, with a good command of German, I am always eager to embrace new challenges, explore innovative technologies, and contribute to impactful projects."
+    ]
   }
 }

@@ -6,31 +6,71 @@
     "notFound": "Projet introuvable !",
     "list": [
       {
-        "id": "portfolio",
-        "title": "Site Portfolio",
-        "description": "Un site portfolio personnel."
-      },
-      {
         "id": "ecommerce",
         "title": "Application E-Commerce",
-        "description": "Une plateforme de shopping en ligne."
+        "description": "Développement d'une plateforme de shopping en ligne avec JHipster, conception mobile-first et déploiement sur cluster Azure.",
+        "category": "Développement Web"
       },
       {
-        "id": "blog",
-        "title": "Application Blog",
-        "description": "Une plateforme de blogs pour écrivains."
+        "id": "ocean-body-comparison",
+        "title": "Comparaison entre l'océan et le corps humain",
+        "description": "Un site web interactif explorant les similarités entre l'océan et le corps humain, utilisant Tailwind, TypeScript et Vite.",
+        "category": "Projets de compétition"
+      },
+      {
+        "id": "nanvix-optimization",
+        "title": "Optimisation de Nanvix",
+        "description": "Amélioration des performances du système d'exploitation Nanvix, incluant le préchargement de blocs disques, l'abstraction des sémaphores et l'optimisation de l'ordonnancement.",
+        "category": "Optimisation de systèmes"
+      },
+      {
+        "id": "pentesting-tool",
+        "title": "Outil de pentest automatisé",
+        "description": "Développement d'un outil de pentest pour détecter les vulnérabilités comme XSS, injections SQL, et failles de formulaire, avec intégration de l'API Docker Engine.",
+        "category": "Cybersécurité"
+      },
+      {
+        "id": "climate-action-tool",
+        "title": "Vérité vs. Mythes : Outil pour l'action climatique",
+        "description": "Application interactive déconstruisant les idées reçues sur la crise climatique, basée sur des données fiables du GIEC, de l'ADEME et du Réseau Action Climat.",
+        "category": "Projets de compétition"
+      },
+      {
+        "id": "2d-platform-game",
+        "title": "Jeu de plateforme 2D",
+        "description": "Conception et développement d'un jeu de plateforme 2D en Java, incluant des automates pour les entités, le parsing de fichiers et des capacités spéciales.",
+        "category": "Développement de jeux"
+      },
+      {
+        "id": "std-awareness",
+        "title": "Site interactif sur les IST",
+        "description": "Création d'un site sur la sensibilisation aux IST utilisant TypeScript et Docker lors de la Nuit de l'Info, remportant la 3e place au défi Airbus.",
+        "category": "Projets de compétition"
       }
     ]
   },
   "projectDetails": {
-    "portfolio": {
-      "details": "Construit avec React, Tailwind et TypeScript."
-    },
+    "techStack": "Technologies",
     "ecommerce": {
-      "details": "Comprend la gestion du panier et un paiement sécurisé."
+      "details": "Une application web avancée développée avec JHipster. Fonctionnalités : gestion du panier, paiement sécurisé, design mobile-first et déploiement sur clusters Azure avec pipelines CI/CD."
     },
-    "blog": {
-      "details": "Inclut un éditeur riche et des profils utilisateur."
+    "ocean-body-comparison": {
+      "details": "Site web statique conçu pour la Nuit de l'Info, mettant en avant les similitudes entre l'océan et le corps humain. Construit avec Vite, TypeScript et Tailwind CSS."
+    },
+    "nanvix-optimization": {
+      "details": "Travail sur l'amélioration de Nanvix OS avec un préchargeur de blocs disques, l'implémentation de sémaphores et un ordonnancement optimisé. Appels système conformes aux normes POSIX."
+    },
+    "pentesting-tool": {
+      "details": "Outil de pentest automatisé détectant les XSS, injections SQL et failles de formulaire. API Docker Engine intégrée pour des scans sécurisés et une orchestration flexible."
+    },
+    "climate-action-tool": {
+      "details": "Outil interactif développé pour déconstruire les idées reçues sur l'action climatique. Sources : GIEC, ADEME et Réseau Action Climat. Vise à promouvoir des transitions écologiques justes."
+    },
+    "2d-platform-game": {
+      "details": "Jeu 2D en Java intégrant des automates pour les entités, parsing de fichiers pour la conception de niveaux et capacités spéciales pour les joueurs. Réalisé en équipe."
+    },
+    "std-awareness": {
+      "details": "Site interactif sur la sensibilisation aux IST. Développé pendant la Nuit de l'Info avec TypeScript et Docker, gagnant la 3e place au défi Airbus."
     }
   },
   "header": {
@@ -39,5 +79,13 @@
     "language": "Changer la langue",
     "darkMode": "Mode sombre",
     "lightMode": "Mode clair"
+  },
+  "aboutMe": {
+    "title": "À propos de moi",
+    "description": [
+      "Étudiant en Master d’Informatique à Polytech Grenoble, je suis passionné par le développement logiciel, avec un intérêt particulier pour le développement full-stack et la cybersécurité.",
+      "J'ai acquis une solide expérience en développement d’applications web grâce à mes stages, où j’ai travaillé avec des technologies comme C#, .NET et Next.js. Collaborer avec une équipe pour résoudre des défis techniques complexes est une source de motivation constante pour moi.",
+      "Trilingue en français, grec et anglais, et avec une bonne maîtrise de l’allemand, je suis toujours enthousiaste à l’idée de relever de nouveaux défis, d’apprendre des technologies innovantes et de contribuer à des projets ambitieux."
+    ]
   }
 }

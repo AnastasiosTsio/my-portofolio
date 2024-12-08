@@ -4,6 +4,7 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import Projects from './components/Projects';
 import ProjectDetail from './pages/ProjectDetails';
+import Description from "./components/Description.tsx";
 
 function App() {
 
@@ -12,7 +13,7 @@ function App() {
             <Header/>
             <main className="flex-grow">
                 <Routes>
-                    <Route path="/" element={<Projects/>}/>
+                    <Route path="/" element={<><Description/><Projects/></>}/>
                     <Route path="/projects/:id" element={<ProjectDetail/>}/>
                 </Routes>
             </main>
