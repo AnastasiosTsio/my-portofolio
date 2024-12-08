@@ -5,7 +5,7 @@ import {Link, useLocation, useNavigate} from "react-router-dom";
 export default function Header() {
     const {t, i18n} = useTranslation();
     const [darkMode, setDarkMode] = useState(false);
-    const [scrollToProjectsAfterNavigation, setScrollToProjectsAfterNavigation] = useState(false);
+    const [scrollToSectionAfterNavigation, setScrollToSectionAfterNavigation] = useState<string | null>(null);
     const navigate = useNavigate();
     const location = useLocation();
 
@@ -16,30 +16,30 @@ export default function Header() {
         setDarkMode(!darkMode);
     };
 
-    const handleScrollToProjects = (e: React.MouseEvent<HTMLAnchorElement, MouseEvent>) => {
+    const handleScrollToSection = (e: React.MouseEvent<HTMLAnchorElement, MouseEvent>, sectionId: string) => {
         e.preventDefault();
         if (location.pathname !== "/") {
-            // Set the flag to scroll after navigation
-            setScrollToProjectsAfterNavigation(true);
+            // Set the section to scroll after navigation
+            setScrollToSectionAfterNavigation(sectionId);
             navigate("/");
         } else {
-            scrollToProjects();
+            scrollToSection(sectionId);
         }
     };
 
-    const scrollToProjects = () => {
-        const projectsSection = document.getElementById("projects");
-        if (projectsSection) {
-            projectsSection.scrollIntoView({behavior: "smooth"});
+    const scrollToSection = (sectionId: string) => {
+        const sectionElement = document.getElementById(sectionId);
+        if (sectionElement) {
+            sectionElement.scrollIntoView({behavior: "smooth"});
         }
     };
 
     useEffect(() => {
-        if (scrollToProjectsAfterNavigation && location.pathname === "/") {
-            scrollToProjects();
-            setScrollToProjectsAfterNavigation(false);
+        if (scrollToSectionAfterNavigation && location.pathname === "/") {
+            scrollToSection(scrollToSectionAfterNavigation);
+            setScrollToSectionAfterNavigation(null);
         }
-    }, [location.pathname, scrollToProjectsAfterNavigation]);
+    }, [location.pathname, scrollToSectionAfterNavigation]);
 
     const changeLanguage = (language: string) => {
         i18n.changeLanguage(language);
@@ -52,8 +52,15 @@ export default function Header() {
             </h1>
             <nav className="flex items-center space-x-4">
                 <a
+                    href="#about"
+                    onClick={(e) => handleScrollToSection(e, "about")}
+                    className="hover:underline"
+                >
+                    {t("header.about")}
+                </a>
+                <a
                     href="#projects"
-                    onClick={handleScrollToProjects}
+                    onClick={(e) => handleScrollToSection(e, "projects")}
                     className="hover:underline"
                 >
                     {t("header.projects")}

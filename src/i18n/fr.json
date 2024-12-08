@@ -76,16 +76,17 @@
   "header": {
     "title": "Mon Portefeuille",
     "projects": "Projets",
+    "about": "À Propos",
     "language": "Changer la langue",
     "darkMode": "Mode sombre",
     "lightMode": "Mode clair"
   },
   "aboutMe": {
-    "title": "À propos de moi",
+    "title": "À Propos de Moi",
     "description": [
-      "Étudiant en Master d’Informatique à Polytech Grenoble, je suis passionné par le développement logiciel, avec un intérêt particulier pour le développement full-stack et la cybersécurité.",
-      "J'ai acquis une solide expérience en développement d’applications web grâce à mes stages, où j’ai travaillé avec des technologies comme C#, .NET et Next.js. Collaborer avec une équipe pour résoudre des défis techniques complexes est une source de motivation constante pour moi.",
-      "Trilingue en français, grec et anglais, et avec une bonne maîtrise de l’allemand, je suis toujours enthousiaste à l’idée de relever de nouveaux défis, d’apprendre des technologies innovantes et de contribuer à des projets ambitieux."
+      "Je suis étudiant en Master d’Informatique à Polytech Grenoble, spécialisé en systèmes et réseaux. Passionné par le développement full-stack et la cybersécurité, je m'engage à résoudre des défis techniques complexes tout en explorant continuellement des technologies innovantes pour créer des solutions impactantes.",
+      "Fort d’une expérience acquise lors de stages et de projets personnels, j’ai travaillé sur la modernisation d’applications web avec .NET, l’optimisation des performances système et l’amélioration de l’expérience utilisateur grâce à des frameworks comme Next.js. Mes projets incluent également le développement d’outils de pentesting automatisés et la création de solutions logicielles alliant créativité et précision technique.",
+      "Trilingue en français, grec et anglais, avec une bonne maîtrise de l’allemand, j’évolue avec aisance dans des environnements multiculturels et collaboratifs. Mon expérience de leadership au sein de l’IAESTE a renforcé mon adaptabilité et mes compétences en travail d’équipe, me permettant de contribuer efficacement à des projets divers et dynamiques ayant un impact durable."
     ]
   }
 }

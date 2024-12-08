@@ -121,6 +121,7 @@
   "header": {
     "title": "My Portfolio",
     "projects": "Projects",
+    "about": "About Me",
     "language": "Change language",
     "darkMode": "Dark Mode",
     "lightMode": "Light Mode"
