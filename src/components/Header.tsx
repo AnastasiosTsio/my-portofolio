@@ -57,6 +57,13 @@ export default function Header() {
                 >
                     {t("header.projects")}
                 </a>
+                <a
+                    href="#work-experience"
+                    onClick={(e) => handleScrollToSection(e, "work-experience")}
+                    className="hover:underline"
+                >
+                    {t("header.workExperience")}
+                </a>
                 <select
                     onChange={(e) => changeLanguage(e.target.value)}
                     className="px-2 py-1 rounded"

@@ -118,10 +118,59 @@
       ]
     }
   },
+  "workExperience": {
+    "title": "Work Experience",
+    "list": [
+      {
+        "id": "rose-hulman",
+        "title": "Full Stack Developer Intern",
+        "company": "Rose-Hulman Ventures",
+        "location": "Terre Haute, Indiana, USA",
+        "duration": "May 2024 - August 2024",
+        "description": "Migrated over 20 web pages from ASP.NET Forms to .NET 8 within 4 months. Developed new features including a user journal to enhance user experience. Optimized post-migration performance reducing loading times and maintained the existing system while resolving critical bugs.",
+        "techStack": [
+          "ASP.NET",
+          ".NET 8",
+          "C#",
+          "Git",
+          "SQL Server"
+        ]
+      },
+      {
+        "id": "bde-manager",
+        "title": "Web Manager",
+        "company": "Bureau des Élèves (BDE) Polytech Grenoble",
+        "location": "Grenoble, France",
+        "duration": "April 2023 - May 2024",
+        "description": "Managed and improved the BDE website using Next.js, optimizing user experience. Deployed new features and updates for students and staff. Resolved technical issues and maintained website performance.",
+        "techStack": [
+          "Next.js",
+          "JavaScript",
+          "CSS",
+          "Git"
+        ]
+      },
+      {
+        "id": "biomedical-intern",
+        "title": "Biomedical Data Science Intern",
+        "company": "Movement Research and Analysis Lab",
+        "location": "Nevers, France",
+        "duration": "July 2021 - August 2021",
+        "description": "Analyzed patient mobility data using Zeno pressure mats and 3D cameras. Automated gait report analysis with Python scripting. Participated in rehabilitation sessions using HoloLens to improve motor skills in elderly patients. Collaborated with healthcare professionals to create personalized plans based on data analysis.",
+        "techStack": [
+          "Python",
+          "HoloLens",
+          "3D Cameras",
+          "Zeno Pressure Mats"
+        ]
+      }
+    ]
+  },
   "header": {
     "title": "My Portfolio",
     "projects": "Projects",
     "about": "About Me",
+    "workExperience": "Work Experience",
     "language": "Change language",
     "darkMode": "Dark Mode",
     "lightMode": "Light Mode"

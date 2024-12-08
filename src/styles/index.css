@@ -163,3 +163,68 @@ section {
     gap: 1.5rem;
     padding: 2rem;
 }
+
+/* Control (input area) */
+.select__control {
+    background-color: var(--secondary-bg);
+    border-color: var(--border-color);
+    color: var(--primary-text);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.select__control:hover {
+    border-color: var(--accent-hover);
+}
+
+.select__control--is-focused {
+    border-color: var(--accent-hover);
+    box-shadow: 0 0 3px var(--accent-hover);
+}
+
+/* Placeholder */
+.select__placeholder {
+    color: var(--primary-text);
+}
+
+/* Input Text */
+.select__input input {
+    color: inherit;
+}
+
+/* Menu */
+.select__menu {
+    background-color: var(--secondary-bg);
+    color: var(--primary-text);
+    box-shadow: 0 4px 6px var(--shadow-color);
+}
+
+/* Option (Dropdown Items) */
+.select__option {
+    background-color: var(--secondary-bg);
+    color: var(--primary-text);
+    cursor: pointer;
+}
+
+.select__option:hover,
+.select__option--is-focused {
+    background-color: var(--accent-hover);
+    color: var(--button-text);
+}
+
+.select__option--is-selected {
+    background-color: var(--accent);
+    color: var(--button-text);
+}
+
+/* Indicators (e.g., Dropdown Arrow) */
+.select__indicator {
+    color: var(--primary-text);
+}
+
+.select__indicator:hover {
+    color: var(--accent-hover);
+}
+
+.select__indicator-separator {
+    background-color: var(--border-color);
+}

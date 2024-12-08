@@ -5,6 +5,8 @@ import Footer from './components/Footer';
 import Projects from './components/Projects';
 import ProjectDetail from './pages/ProjectDetails';
 import Description from "./components/Description.tsx";
+import WorkExperience from "./components/WorkExperience.tsx";
+import WorkExperienceDetails from "./pages/WorkExperienceDetails.tsx";
 
 function App() {
 
@@ -13,8 +15,9 @@ function App() {
             <Header/>
             <main className="flex-grow container mx-auto">
                 <Routes>
-                    <Route path="/" element={<><Description/><Projects/></>}/>
+                    <Route path="/" element={<><Description/><WorkExperience/><Projects/></>}/>
                     <Route path="/projects/:id" element={<ProjectDetail/>}/>
+                    <Route path="/work-experience/:id" element={<WorkExperienceDetails/>}/>
                 </Routes>
             </main>
             <Footer/>

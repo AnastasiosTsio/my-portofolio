@@ -73,10 +73,59 @@
       "details": "Site interactif sur la sensibilisation aux IST. Développé pendant la Nuit de l'Info avec TypeScript et Docker, gagnant la 3e place au défi Airbus."
     }
   },
+  "workExperience": {
+    "title": "Expérience Professionnelle",
+    "list": [
+      {
+        "id": "rose-hulman",
+        "title": "Stagiaire en développement Full Stack",
+        "company": "Rose-Hulman Ventures",
+        "location": "Terre Haute, Indiana, États-Unis",
+        "duration": "Mai 2024 - Août 2024",
+        "description": "Migration de plus de 20 pages web d'ASP.NET Forms vers .NET 8 en 4 mois. Développement de nouvelles fonctionnalités, notamment un journal utilisateur, pour améliorer l'expérience utilisateur. Optimisation des performances post-migration, réduisant les temps de chargement. Maintenance du système existant et résolution de bugs critiques.",
+        "techStack": [
+          "ASP.NET",
+          ".NET 8",
+          "C#",
+          "Git",
+          "SQL Server"
+        ]
+      },
+      {
+        "id": "bde-manager",
+        "title": "Manager Web",
+        "company": "Bureau des Élèves (BDE) Polytech Grenoble",
+        "location": "Grenoble, France",
+        "duration": "Avril 2023 - Mai 2024",
+        "description": "Gestion et amélioration du site web du BDE de Polytech Grenoble avec Next.js, optimisant l'expérience utilisateur. Déploiement de nouvelles fonctionnalités et mises à jour pour les étudiants et le personnel. Résolution des problèmes techniques et maintien des performances du site.",
+        "techStack": [
+          "Next.js",
+          "JavaScript",
+          "CSS",
+          "Git"
+        ]
+      },
+      {
+        "id": "biomedical-intern",
+        "title": "Stagiaire en science des données biomédicales",
+        "company": "Laboratoire de recherche et d'analyse du mouvement",
+        "location": "Nevers, France",
+        "duration": "Juillet 2021 - Août 2021",
+        "description": "Analyse des données de mobilité des patients avec des tapis de pression Zeno et des caméras 3D. Automatisation de l'analyse des rapports de marche avec des scripts Python. Participation aux sessions de réhabilitation utilisant HoloLens pour améliorer les capacités motrices des patients âgés. Collaboration avec des professionnels de la santé pour créer des plans personnalisés basés sur les analyses de données.",
+        "techStack": [
+          "Python",
+          "HoloLens",
+          "Caméras 3D",
+          "Tapis de pression Zeno"
+        ]
+      }
+    ]
+  },
   "header": {
     "title": "Mon Portefeuille",
     "projects": "Projets",
     "about": "À Propos",
+    "workExperience": "Expérience Professionnelle",
     "language": "Changer la langue",
     "darkMode": "Mode sombre",
     "lightMode": "Mode clair"

@@ -1,5 +1,5 @@
 import {useMemo, useState} from 'react';
-import Select, {MultiValue} from 'react-select';
+import Select, {MultiValue, StylesConfig} from 'react-select';
 import {useTranslation} from 'react-i18next';
 import {Link} from 'react-router-dom';
 
@@ -23,7 +23,7 @@ export default function Projects() {
             ...project,
             techStack: projectDetails[project.id]?.['tech-stack'] || [],
         }));
-    }, [allProjects, projectDetails]);
+    }, []);
 
     // Extract categories and skills dynamically
     const categoryOptions = useMemo(() => {
@@ -58,6 +58,58 @@ export default function Projects() {
         return categoryMatches && skillMatches;
     });
 
+    const customStyles: StylesConfig<Option, true> = {
+        control: (base) => ({
+            ...base,
+            backgroundColor: 'var(--secondary-bg)',
+            borderColor: 'var(--border-color)',
+            color: 'var(--primary-text)',
+            boxShadow: 'none',
+            '&:hover': {
+                borderColor: 'var(--accent-hover)',
+            },
+        }),
+        menu: (base) => ({
+            ...base,
+            backgroundColor: 'var(--secondary-bg)',
+        }),
+        option: (base, {isFocused, isSelected}) => ({
+            ...base,
+            backgroundColor: isSelected
+                ? 'var(--accent)'
+                : isFocused
+                    ? 'var(--accent-hover)'
+                    : 'var(--secondary-bg)',
+            color: isSelected || isFocused ? 'var(--button-text)' : 'var(--primary-text)',
+        }),
+        multiValue: (base) => ({
+            ...base,
+            backgroundColor: 'var(--accent-hover)', // Adjust for a highlighted background
+            color: 'var(--button-text)', // Text color for the selected item
+        }),
+        multiValueLabel: (base) => ({
+            ...base,
+            color: 'var(--button-text)', // Text color inside the chip
+        }),
+        multiValueRemove: (base) => ({
+            ...base,
+            color: 'var(--button-text)', // Close button color
+            '&:hover': {
+                backgroundColor: 'var(--accent)',
+                color: 'var(--primary-text)', // Change color on hover
+            },
+        }),
+        placeholder: (base) => ({
+            ...base,
+            color: 'var(--primary-text)', // Placeholder text color
+        }),
+        input: (base) => ({
+            ...base,
+            color: 'var(--primary-text)', // Input text color
+        }),
+    };
+
+
     return (
         <div id="projects" className="p-8">
             <h1 className="text-3xl font-bold mb-6">{t('projects.title')}</h1>
@@ -72,10 +124,12 @@ export default function Projects() {
                         options={categoryOptions}
                         isMulti
                         placeholder="Select categories"
+                        styles={customStyles}
                         onChange={(selectedOptions) =>
                             setSelectedCategories(selectedOptions || [])
                         }
                     />
+
                 </div>
 
                 {/* Filter by Skill */}
@@ -87,6 +141,7 @@ export default function Projects() {
                         options={skillOptions}
                         isMulti
                         placeholder="Select skills"
+                        styles={customStyles}
                         onChange={(selectedOptions) =>
                             setSelectedSkills(selectedOptions || [])
                         }
@@ -99,16 +154,18 @@ export default function Projects() {
                 {filteredProjects.map((project) => (
                     <article
                         key={project.id}
-                        className="border p-4 rounded-lg shadow hover:shadow-lg transition"
+                        className="border p-4 rounded-lg shadow hover:shadow-lg transition flex flex-col justify-between"
                         aria-labelledby={`project-title-${project.id}`}
                     >
-                        <h2 id={`project-title-${project.id}`} className="text-xl font-semibold">
-                            {project.title}
-                        </h2>
-                        <p className="text-gray-600">{project.description}</p>
+                        <div>
+                            <h2 id={`project-title-${project.id}`} className="text-xl font-semibold">
+                                {project.title}
+                            </h2>
+                            <p className="text-gray-600">{project.description}</p>
+                        </div>
                         <Link
                             to={`/projects/${project.id}`}
-                            className="text-blue-500 hover:underline mt-4 block"
+                            className="text-blue-500 hover:underline mt-4"
                         >
                             {t('projects.viewDetails', 'View Details')}
                         </Link>
