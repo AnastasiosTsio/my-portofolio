@@ -11,7 +11,7 @@ function App() {
     return (
         <div className="min-h-screen w-full flex flex-col">
             <Header/>
-            <main className="flex-grow">
+            <main className="flex-grow container mx-auto">
                 <Routes>
                     <Route path="/" element={<><Description/><Projects/></>}/>
                     <Route path="/projects/:id" element={<ProjectDetail/>}/>

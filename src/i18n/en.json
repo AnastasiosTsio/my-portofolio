@@ -128,9 +128,9 @@
   "aboutMe": {
     "title": "About Me",
     "description": [
-      "I am a Master’s student in Computer Science at Polytech Grenoble, deeply passionate about software development, with a strong focus on full-stack development and cybersecurity.",
-      "I have gained valuable experience in web application development through internships, where I worked with technologies such as C#, .NET, and Next.js. I find great satisfaction in collaborating with teams to tackle complex technical challenges.",
-      "Trilingual in French, Greek, and English, with a good command of German, I am always eager to embrace new challenges, explore innovative technologies, and contribute to impactful projects."
+      "I am a Master’s student in Computer Science at Polytech Grenoble, specializing in systems and networks. Passionate about full-stack development and cybersecurity, I am committed to solving complex technical challenges while continuously exploring innovative technologies to create impactful solutions.",
+      "With hands-on experience gained through internships and personal projects, I have worked on modernizing web applications using .NET, optimizing system performance, and enhancing user experiences with frameworks like Next.js. My projects also include developing automated penetration testing tools and creating engaging software solutions that combine creativity with technical precision.",
+      "Trilingual in French, Greek, and English, with a good command of German, I thrive in collaborative, multicultural environments. My leadership experience with IAESTE has further honed my adaptability and teamwork skills, enabling me to effectively contribute to diverse and dynamic projects that leave a lasting impact."
     ]
   }
 }
