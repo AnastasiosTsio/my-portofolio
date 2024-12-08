@@ -27,16 +27,16 @@ export default function ProjectDetail() {
         <div>
             <div className="p-8">
                 <h1 className="text-3xl font-bold">{project.title}</h1>
-                <p className="mt-4 text-gray-700">{project.description}</p>
-                <p className="mt-4 text-gray-500">{details}</p>
+                <p className="mt-4">{project.description}</p>
+                <p className="mt-4">{details}</p>
             </div>
             <div className="p-8">
                 <h2 className="text-2xl font-bold">{t('projectDetails.techStack')}</h2>
-                <ul className="flex flex-row gap-4 mt-4 justify-center">
+                <ul className="flex flex-wrap gap-4 mt-4 justify-center">
                     {techStack.map((tech: string, index: number) => (
-                        <li key={index} className="bg-gray-100 px-4 py-2 rounded shadow">
+                        <article key={index} className="px-4 py-2 rounded shadow">
                             {tech}
-                        </li>
+                        </article>
                     ))}
                 </ul>
             </div>

@@ -4,17 +4,9 @@ import {Link, useLocation, useNavigate} from "react-router-dom";
 
 export default function Header() {
     const {t, i18n} = useTranslation();
-    const [darkMode, setDarkMode] = useState(false);
     const [scrollToSectionAfterNavigation, setScrollToSectionAfterNavigation] = useState<string | null>(null);
     const navigate = useNavigate();
     const location = useLocation();
-
-    const toggleDarkMode = () => {
-        const htmlElement = document.documentElement;
-        const newTheme = darkMode ? "light" : "dark";
-        htmlElement.setAttribute("data-theme", newTheme);
-        setDarkMode(!darkMode);
-    };
 
     const handleScrollToSection = (e: React.MouseEvent<HTMLAnchorElement, MouseEvent>, sectionId: string) => {
         e.preventDefault();
@@ -46,7 +38,7 @@ export default function Header() {
     };
 
     return (
-        <header className="p-4 flex items-center justify-between">
+        <header className="p-4 flex flex-wrap items-center justify-between">
             <h1 className="text-2xl font-bold">
                 <Link to="/">{t("header.title")}</Link>
             </h1>
@@ -73,13 +65,6 @@ export default function Header() {
                     <option value="en">English</option>
                     <option value="fr">Français</option>
                 </select>
-                <button
-                    onClick={toggleDarkMode}
-                    className="px-3 py-1 rounded-full"
-                    aria-label={t("header.darkMode")}
-                >
-                    {darkMode ? t("header.lightMode") : t("header.darkMode")}
-                </button>
             </nav>
         </header>
     );
